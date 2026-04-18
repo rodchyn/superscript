@@ -3,7 +3,7 @@
     "description": "Convert number to utf-8 or html entities superscript",
     "type": "library",
     "require-dev": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^8.4 || ^12.0"
     },
     "license": "MIT",
     "authors": [
